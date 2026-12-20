@@ -1,0 +1,11 @@
+{
+  "id":"./", "name":"Facture Zen", "short_name":"Facture Zen",
+  "description":"Créez vos factures et suivez les règlements de vos clients.",
+  "lang":"fr", "start_url":"./", "scope":"./", "display":"standalone",
+  "background_color":"#0c0f12", "theme_color":"#0c0f12",
+  "icons":[
+    {"src":"zen-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"zen-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"zen-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
