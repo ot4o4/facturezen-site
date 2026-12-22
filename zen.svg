@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="g" x2=".75" y2="1"><stop stop-color="#1f242b"/><stop offset="1" stop-color="#0b0e12"/></linearGradient></defs>
-<path fill="url(#g)" d="M0 0h128v128H0z"/>
-<path fill="#f4f4f5" d="M31 31h66v14.8H53L97 81v16H31V82h44L31 47z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="512" height="512">
+<defs>
+  <pattern id="dots" patternUnits="userSpaceOnUse" width="10" height="10">
+    <circle cx="5.0" cy="5.0" r="2.95" fill="#ffffff"/>
+  </pattern>
+  <clipPath id="clip">
+    <path transform="translate(-51 -103) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z"/>
+  </clipPath>
+</defs>
+<rect width="480" height="480" rx="0" fill="#18181c"/>
+<g transform="translate(33.6 33.6) scale(0.86)">
+<g fill="none" stroke="#ffffff" stroke-width="0.096" stroke-linejoin="miter"><path transform="translate(-103.0 -51.0) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.18"/><path transform="translate(-97.8 -56.2) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.21"/><path transform="translate(-92.6 -61.4) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.23"/><path transform="translate(-87.4 -66.6) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.26"/><path transform="translate(-82.2 -71.8) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.29"/><path transform="translate(-77.0 -77.0) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.31"/><path transform="translate(-71.8 -82.2) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.34"/><path transform="translate(-66.6 -87.4) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.37"/><path transform="translate(-61.4 -92.6) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.39"/><path transform="translate(-56.2 -97.8) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.42"/></g>
+<g clip-path="url(#clip)">
+  <rect width="480" height="480" fill="#18181c"/>
+  <rect width="480" height="480" fill="url(#dots)"/>
+</g>
+</g>
 </svg>

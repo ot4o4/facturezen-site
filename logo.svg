@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0a0a0a"/><path d="M9 9h14v3.2H13.6l9.4 7.6V23H9v-3.2h9.4L9 12.2z" fill="#f4f4f5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+<defs>
+  <pattern id="dots" patternUnits="userSpaceOnUse" width="28" height="28">
+    <circle cx="14.0" cy="14.0" r="8.2" fill="#ffffff"/>
+  </pattern>
+  <clipPath id="clip">
+    <path transform="translate(-51 -103) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z"/>
+  </clipPath>
+</defs>
+<rect width="480" height="480" rx="112" fill="#18181c"/>
+
+<g fill="none" stroke="#ffffff" stroke-width="0.303" stroke-linejoin="miter"><path transform="translate(-95 -59) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.18"/><path transform="translate(-84 -70) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.26"/><path transform="translate(-73 -81) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.34"/><path transform="translate(-62 -92) scale(19.8)" d="M8 8h16v3.6H13.3l10.7 8.6V24H8v-3.6h10.7L8 11.8z" opacity="0.42"/></g>
+<g clip-path="url(#clip)">
+  <rect width="480" height="480" fill="#18181c"/>
+  <rect width="480" height="480" fill="url(#dots)"/>
+</g>
+
+</svg>
